@@ -161,7 +161,7 @@ krstock: error: broken.csv: line 4: duplicate date 2024-03-05 (already on line 3
 | volatility | sample standard deviation of period returns × √252 |
 | average cost | total contributions / shares bought |
 | money-weighted return | annual IRR of (−contribution at each buy date, +final value), solved by bisection |
-| rebalancing orders | `floor(|target − current| / price)` shares, capped by available cash |
+| rebalancing orders | `floor(abs(target − current) / price)` shares, capped by available cash |
 
 The tick table (since January 2023): 1 won below 2,000; 5 won below 5,000; 10 won below
 20,000; 50 won below 50,000; 100 won below 200,000; 500 won below 500,000; 1,000 won above
